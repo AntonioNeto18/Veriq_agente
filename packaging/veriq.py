@@ -33,7 +33,16 @@ def _require_dependencies() -> None:
         sys.exit(2)
 
 
+def _force_utf8_stdout() -> None:
+    """Windows consoles and pipes default to a legacy code page (e.g. cp1252), which garbles
+    accented text and crashes on characters outside it. The JSON output is always UTF-8."""
+    reconfigure = getattr(sys.stdout, "reconfigure", None)
+    if reconfigure is not None:
+        reconfigure(encoding="utf-8")
+
+
 def _emit(data: dict) -> None:
+    _force_utf8_stdout()
     print(json.dumps(data, ensure_ascii=False, indent=2))
 
 
