@@ -47,6 +47,7 @@ def main() -> None:
         root = dist / name
         (root / "scripts").mkdir(parents=True)
         shutil.copy(HERE / "skills" / name / "SKILL.md", root / "SKILL.md")
+        shutil.copy(HERE / "INSTALL.md", root / "INSTALL.md")
         refs = HERE / "skills" / name / "references"
         if refs.exists():
             shutil.copytree(refs, root / "references")
