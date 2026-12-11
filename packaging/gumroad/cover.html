@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{background:#0e131d;color:#e8ecf3;font-family:"Segoe UI",system-ui,sans-serif;
+  display:grid;grid-template-columns:560px 1fr;gap:48px;padding:72px 64px;position:relative}
+body::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 420px at 85% 15%,rgba(61,220,151,.10),transparent 70%),
+  radial-gradient(600px 400px at 5% 100%,rgba(120,140,255,.10),transparent 70%)}
+.left,.term{position:relative}
+.eyebrow{font:600 15px/1 Consolas,monospace;letter-spacing:.18em;color:#3ddc97;margin-bottom:26px}
+h1{font-size:58px;line-height:1.06;font-weight:700;letter-spacing:-.02em}
+h1 span{color:#3ddc97}
+.sub{margin-top:26px;font-size:21px;line-height:1.45;color:#a9b3c4;max-width:500px}
+.chips{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-size:15px;padding:8px 14px;border:1px solid #2a3446;border-radius:999px;color:#cfd6e2;background:#141b28}
+.term{align-self:center;background:#121926;border:1px solid #263044;border-radius:16px;
+  box-shadow:0 30px 80px rgba(0,0,0,.45);font:15px/1.55 Consolas,monospace;overflow:hidden}
+.bar{display:flex;gap:8px;padding:14px 18px;border-bottom:1px solid #222b3c}
+.bar i{width:12px;height:12px;border-radius:50%;background:#2c3548}
+.body{padding:20px 24px 24px}
+.ask{color:#e8ecf3;margin-bottom:10px}.ask b{color:#7f8cff;font-weight:400}
+.row{display:grid;grid-template-columns:118px 1fr 96px;gap:12px;color:#b8c1d1;white-space:nowrap}
+.row .id{color:#8b96aa}.doc{color:#3ddc97}.hyp{color:#f2c14e}
+.more{color:#8b96aa;margin:4px 0 2px}
+.tot{color:#e8ecf3;margin-top:8px}
+hr{border:0;border-top:1px dashed #263044;margin:16px 0}
+.ok{color:#3ddc97}
+</style></head><body>
+<div class="left">
+  <div class="eyebrow">AGENT SKILL · OPENAPI 2.0 / 3.0 / 3.1</div>
+  <h1>OpenAPI spec in.<br><span>Test plan &amp; Postman collection</span> out.</h1>
+  <p class="sub">Your AI assistant explains every endpoint, plans positive and negative tests, and builds a validated Postman v2.1.0 collection. 100% offline.</p>
+  <div class="chips">
+    <span class="chip">Claude Code</span><span class="chip">Claude.ai</span><span class="chip">Any agent that runs Python</span><span class="chip">Never calls your API</span>
+  </div>
+</div>
+<div class="term">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="ask"><b>&gt;</b> Which tests should I write for POST /users?</div>
+    <div class="row"><span class="id">createUser-01</span><span>Valid request</span><span class="doc">documented</span></div>
+    <div class="row"><span class="id">createUser-02</span><span>Request without credentials</span><span class="doc">documented</span></div>
+    <div class="row"><span class="id">createUser-06</span><span>Missing required 'email'</span><span class="doc">documented</span></div>
+    <div class="row"><span class="id">createUser-09</span><span>'name' longer than 80 chars</span><span class="doc">documented</span></div>
+    <div class="row"><span class="id">createUser-12</span><span>'email' invalid format</span><span class="doc">documented</span></div>
+    <div class="row"><span class="id">createUser-15</span><span>Unaccepted Content-Type</span><span class="hyp">hypothesis</span></div>
+    <div class="tot">15 scenarios · 14 documented · 1 hypothesis</div>
+    <hr>
+    <div class="ask"><b>&gt;</b> Generate a Postman collection with test scenarios</div>
+    <div class="ok">✓ 34 requests · 2 folders · schema-validated v2.1.0</div>
+    <div class="row" style="grid-template-columns:1fr"><span>variables: baseUrl, bearerAuthToken (left empty)</span></div>
+  </div>
+</div>
+</body></html>
