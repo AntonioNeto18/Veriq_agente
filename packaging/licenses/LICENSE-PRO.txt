@@ -1,0 +1,49 @@
+OpenAPI Test Suite Pro - Single-User Commercial License
+
+Copyright (c) 2026 AntonioNeto18. All rights reserved.
+
+This license applies to the "openapi-test-suite-pro" package (the "Software"),
+including its SKILL.md, references, scripts and the bundled engine.
+
+1. GRANT
+   When you buy the Software, you (one individual person) receive a
+   non-exclusive, non-transferable license to:
+   a) install and use the Software on any number of your own devices and in your
+      own AI assistant accounts;
+   b) use it for personal and commercial work, including work for your clients
+      and employer;
+   c) modify the Software for your own use.
+
+2. OUTPUTS
+   Everything the Software generates for you (explanations, test plans, Postman
+   collections) belongs to you. You may use and share those outputs freely.
+
+3. RESTRICTIONS
+   You may not:
+   a) share, resell, sublicense, rent or redistribute the Software, modified or
+      not, in whole or in part;
+   b) publish it in a public repository, skill marketplace, plugin directory or
+      file-sharing site;
+   c) let other people use your copy. Each person who uses the Software needs
+      their own license. For team licenses, contact the author.
+
+4. UPDATES
+   Updates are provided at the author's discretion through your purchase page
+   and are covered by this same license.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. Test plans and
+   collections are suggestions derived from your specification. You are
+   responsible for reviewing them before running them against any system.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+   The author's total liability is limited to the amount you paid for the
+   license.
+
+7. TERMINATION
+   This license ends automatically if you break its terms. You must then delete
+   all copies of the Software.

@@ -14,8 +14,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 EDITIONS = {
-    "openapi-explainer": {"full": False},
-    "openapi-test-suite-pro": {"full": True},
+    "openapi-explainer": {"full": False, "license": "LICENSE-MIT.txt"},
+    "openapi-test-suite-pro": {"full": True, "license": "LICENSE-PRO.txt"},
 }
 PRO_ONLY = ["core/test_planner.py", "core/postman_generator.py", "core/postman_validator.py",
             "tools/test_planning_tools.py", "tools/postman_tools.py", "schemas"]
@@ -48,6 +48,7 @@ def main() -> None:
         (root / "scripts").mkdir(parents=True)
         shutil.copy(HERE / "skills" / name / "SKILL.md", root / "SKILL.md")
         shutil.copy(HERE / "INSTALL.md", root / "INSTALL.md")
+        shutil.copy(HERE / "licenses" / opts["license"], root / "LICENSE.txt")
         refs = HERE / "skills" / name / "references"
         if refs.exists():
             shutil.copytree(refs, root / "references")

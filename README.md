@@ -158,3 +158,13 @@ python packaging/build.py   # gera packaging/dist/*.zip
 | `openapi-test-suite-pro` | tudo acima + planejamento de testes e collection Postman v2.1.0 |
 
 Os pacotes dependem de `pyyaml` e `jsonschema`. Rode o build novamente sempre que `core/` mudar.
+
+## Licença
+
+Este repositório é proprietário (todos os direitos reservados); veja [LICENSE](LICENSE).
+Os pacotes gerados por `packaging/build.py` levam a própria licença em `LICENSE.txt`:
+
+| Pacote | Licença |
+|---|---|
+| `openapi-explainer` | MIT (`packaging/licenses/LICENSE-MIT.txt`) |
+| `openapi-test-suite-pro` | Comercial, uso individual (`packaging/licenses/LICENSE-PRO.txt`) |
