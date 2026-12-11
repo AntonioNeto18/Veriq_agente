@@ -24,19 +24,19 @@ COMMON_IMPORT = "from ..core.postman_generator import CollectionGenerationError\
 
 def vendor(source: Path, target: Path, full: bool) -> None:
     shutil.copytree(source, target, ignore=shutil.ignore_patterns("__pycache__", "agent.py", "skills", "*.pyc"))
-    (target / "__init__.py").write_text('"""Vendored veriq core (no Google ADK dependency, no network access)."""\n')
-    (target / "tools" / "__init__.py").write_text('"""CLI-facing tool functions. None of them sends HTTP requests."""\n')
+    (target / "__init__.py").write_text('"""Vendored veriq core (no Google ADK dependency, no network access)."""\n', encoding="utf-8")
+    (target / "tools" / "__init__.py").write_text('"""CLI-facing tool functions. None of them sends HTTP requests."""\n', encoding="utf-8")
     if not full:
         for rel in PRO_ONLY:
             path = target / rel
             shutil.rmtree(path) if path.is_dir() else path.unlink()
     common = target / "tools" / "_common.py"
-    text = common.read_text()
+    text = common.read_text(encoding="utf-8")
     assert COMMON_IMPORT in text, "tools/_common.py changed; update build.py"
     common.write_text(text.replace(COMMON_IMPORT,
         "try:\n    from ..core.postman_generator import CollectionGenerationError\n"
         "except ImportError:  # free edition ships without the Postman generator\n"
-        "    class CollectionGenerationError(Exception):\n        pass\n"))
+        "    class CollectionGenerationError(Exception):\n        pass\n"), encoding="utf-8")
 
 
 def main() -> None:
